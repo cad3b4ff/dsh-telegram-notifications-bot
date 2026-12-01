@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="An agent tool call sends one message into a Telegram chat">
+  <defs>
+    <linearGradient id="tg-bubble" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5ab0e6"/>
+      <stop offset="1" stop-color="#2f83c4"/>
+    </linearGradient>
+    <linearGradient id="tg-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f2f6fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="300" fill="none"/>
+
+  <!-- chat panel -->
+  <rect x="300" y="58" width="288" height="184" rx="16" fill="url(#tg-panel)" stroke="#c9d6e2" stroke-width="2"/>
+  <rect x="300" y="58" width="288" height="40" rx="16" fill="#dce8f2"/>
+  <rect x="300" y="82" width="288" height="16" fill="#dce8f2"/>
+  <circle cx="326" cy="78" r="9" fill="#7fa6c4"/>
+  <rect x="346" y="72" width="96" height="8" rx="4" fill="#a9c2d6"/>
+
+  <!-- incoming rows -->
+  <rect x="320" y="118" width="150" height="12" rx="6" fill="#dbe4ec"/>
+  <rect x="320" y="140" width="112" height="12" rx="6" fill="#e6edf3"/>
+
+  <!-- delivered message bubble -->
+  <path d="M356 168h188a12 12 0 0 1 12 12v34a12 12 0 0 1-12 12H392l-20 16v-16h-16a12 12 0 0 1-12-12v-34a12 12 0 0 1 12-12Z" fill="url(#tg-bubble)"/>
+  <rect x="372" y="183" width="120" height="9" rx="4.5" fill="#ffffff" fill-opacity="0.92"/>
+  <rect x="372" y="199" width="86" height="9" rx="4.5" fill="#ffffff" fill-opacity="0.72"/>
+
+  <!-- agent side: tool call card -->
+  <rect x="56" y="96" width="180" height="108" rx="14" fill="#eef3f8" stroke="#c9d6e2" stroke-width="2"/>
+  <rect x="56" y="96" width="6" height="108" rx="3" fill="#2f83c4"/>
+  <circle cx="90" cy="128" r="12" fill="#c3d5e5"/>
+  <rect x="112" y="122" width="102" height="9" rx="4.5" fill="#a9c2d6"/>
+  <rect x="76" y="152" width="130" height="8" rx="4" fill="#d3dfe9"/>
+  <rect x="76" y="170" width="98" height="8" rx="4" fill="#d3dfe9"/>
+
+  <!-- flight path -->
+  <path d="M240 150c22-30 28 32 52 8" fill="none" stroke="#9fb6c9" stroke-width="2.5" stroke-dasharray="7 7" stroke-linecap="round"/>
+
+  <!-- paper plane -->
+  <path d="M258 108 316 84a6 6 0 0 1 7.7 7.2l-16 52a6 6 0 0 1-10.2 2.5l-16.4-18-14.6 8.6a4.6 4.6 0 0 1-7.7-2.7l-2.6-19.4-6.9-3.3a5.7 5.7 0 0 1 1.5-10.7Z" fill="#2f83c4" transform="translate(-24 -10) scale(0.92)"/>
+  <path d="m282 138 26-36-38 25 .8 9.4a2.4 2.4 0 0 0 4.1 1.6Z" fill="#ffffff" fill-opacity="0.9" transform="translate(-24 -10) scale(0.92)"/>
+</svg>

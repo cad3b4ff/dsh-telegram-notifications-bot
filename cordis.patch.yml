@@ -1,0 +1,6 @@
+- insert:
+    - id: telegram-notifications
+      name: '@local/dsh-telegram-notifications'
+      config:
+        apiBaseUrl: https://api.telegram.org
+        timeoutMs: 20000
