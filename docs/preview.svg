@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="An agent tool call sends one message into a Telegram chat">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="A long agent turn finishes and reports its duration and outcome into a Telegram chat">
   <defs>
     <linearGradient id="tg-bubble" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#5ab0e6"/>
@@ -12,33 +12,47 @@
   <rect width="640" height="300" fill="none"/>
 
   <!-- chat panel -->
-  <rect x="300" y="58" width="288" height="184" rx="16" fill="url(#tg-panel)" stroke="#c9d6e2" stroke-width="2"/>
-  <rect x="300" y="58" width="288" height="40" rx="16" fill="#dce8f2"/>
-  <rect x="300" y="82" width="288" height="16" fill="#dce8f2"/>
-  <circle cx="326" cy="78" r="9" fill="#7fa6c4"/>
-  <rect x="346" y="72" width="96" height="8" rx="4" fill="#a9c2d6"/>
+  <rect x="316" y="52" width="288" height="196" rx="16" fill="url(#tg-panel)" stroke="#c9d6e2" stroke-width="2"/>
+  <rect x="316" y="52" width="288" height="40" rx="16" fill="#dce8f2"/>
+  <rect x="316" y="76" width="288" height="16" fill="#dce8f2"/>
+  <circle cx="342" cy="72" r="9" fill="#7fa6c4"/>
+  <rect x="362" y="66" width="96" height="8" rx="4" fill="#a9c2d6"/>
 
-  <!-- incoming rows -->
-  <rect x="320" y="118" width="150" height="12" rx="6" fill="#dbe4ec"/>
-  <rect x="320" y="140" width="112" height="12" rx="6" fill="#e6edf3"/>
+  <!-- earlier short turn: a quiet, unstyled line -->
+  <rect x="336" y="112" width="128" height="10" rx="5" fill="#e2e9f0"/>
 
-  <!-- delivered message bubble -->
-  <path d="M356 168h188a12 12 0 0 1 12 12v34a12 12 0 0 1-12 12H392l-20 16v-16h-16a12 12 0 0 1-12-12v-34a12 12 0 0 1 12-12Z" fill="url(#tg-bubble)"/>
-  <rect x="372" y="183" width="120" height="9" rx="4.5" fill="#ffffff" fill-opacity="0.92"/>
-  <rect x="372" y="199" width="86" height="9" rx="4.5" fill="#ffffff" fill-opacity="0.72"/>
+  <!-- the completion notice bubble -->
+  <path d="M352 138h196a12 12 0 0 1 12 12v52a12 12 0 0 1-12 12H388l-20 16v-16h-16a12 12 0 0 1-12-12v-52a12 12 0 0 1 12-12Z" fill="url(#tg-bubble)"/>
 
-  <!-- agent side: tool call card -->
-  <rect x="56" y="96" width="180" height="108" rx="14" fill="#eef3f8" stroke="#c9d6e2" stroke-width="2"/>
-  <rect x="56" y="96" width="6" height="108" rx="3" fill="#2f83c4"/>
-  <circle cx="90" cy="128" r="12" fill="#c3d5e5"/>
-  <rect x="112" y="122" width="102" height="9" rx="4.5" fill="#a9c2d6"/>
-  <rect x="76" y="152" width="130" height="8" rx="4" fill="#d3dfe9"/>
-  <rect x="76" y="170" width="98" height="8" rx="4" fill="#d3dfe9"/>
+  <!-- clock: the elapsed duration, the first fact of the notice -->
+  <circle cx="374" cy="160" r="8" fill="none" stroke="#ffffff" stroke-width="2" stroke-opacity="0.95"/>
+  <path d="M374 155v5h4" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-opacity="0.95"/>
+  <rect x="390" y="155" width="96" height="9" rx="4.5" fill="#ffffff" fill-opacity="0.92"/>
 
-  <!-- flight path -->
-  <path d="M240 150c22-30 28 32 52 8" fill="none" stroke="#9fb6c9" stroke-width="2.5" stroke-dasharray="7 7" stroke-linecap="round"/>
+  <!-- three step dots: the step count on the same line -->
+  <circle cx="500" cy="160" r="3.5" fill="#ffffff" fill-opacity="0.85"/>
+  <circle cx="512" cy="160" r="3.5" fill="#ffffff" fill-opacity="0.7"/>
+  <circle cx="524" cy="160" r="3.5" fill="#ffffff" fill-opacity="0.55"/>
 
-  <!-- paper plane -->
-  <path d="M258 108 316 84a6 6 0 0 1 7.7 7.2l-16 52a6 6 0 0 1-10.2 2.5l-16.4-18-14.6 8.6a4.6 4.6 0 0 1-7.7-2.7l-2.6-19.4-6.9-3.3a5.7 5.7 0 0 1 1.5-10.7Z" fill="#2f83c4" transform="translate(-24 -10) scale(0.92)"/>
-  <path d="m282 138 26-36-38 25 .8 9.4a2.4 2.4 0 0 0 4.1 1.6Z" fill="#ffffff" fill-opacity="0.9" transform="translate(-24 -10) scale(0.92)"/>
+  <!-- outcome line: the first line of the model reply -->
+  <rect x="366" y="176" width="176" height="8" rx="4" fill="#ffffff" fill-opacity="0.86"/>
+  <rect x="366" y="192" width="120" height="8" rx="4" fill="#ffffff" fill-opacity="0.6"/>
+
+  <!-- agent side: the long turn that just closed -->
+  <rect x="48" y="88" width="196" height="124" rx="14" fill="#eef3f8" stroke="#c9d6e2" stroke-width="2"/>
+  <rect x="48" y="88" width="6" height="124" rx="3" fill="#2f83c4"/>
+  <circle cx="84" cy="118" r="12" fill="#c3d5e5"/>
+  <rect x="106" y="112" width="112" height="9" rx="4.5" fill="#a9c2d6"/>
+  <rect x="68" y="142" width="150" height="8" rx="4" fill="#d3dfe9"/>
+  <rect x="68" y="160" width="128" height="8" rx="4" fill="#d3dfe9"/>
+  <rect x="68" y="178" width="96" height="8" rx="4" fill="#d3dfe9"/>
+
+  <!-- the elapsed time growing on the agent side -->
+  <circle cx="212" cy="200" r="11" fill="none" stroke="#9fb6c9" stroke-width="2"/>
+  <path d="M212 193v7h5" fill="none" stroke="#9fb6c9" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- hand-off from the finished turn to the chat -->
+  <path d="M256 160c30-26 34 30 66 4" fill="none" stroke="#9fb6c9" stroke-width="2.5" stroke-dasharray="7 7" stroke-linecap="round"/>
+  <path d="M290 118l52-22a6 6 0 0 1 7.7 7.2l-15 48a6 6 0 0 1-10.2 2.5l-15.4-16.8-13.7 8a4.6 4.6 0 0 1-7.7-2.7l-2.4-18.2-6.5-3.1a5.7 5.7 0 0 1 1.5-10.7Z" fill="#2f83c4" transform="translate(-20 -8) scale(0.86)"/>
+  <path d="m312 146 24-33-35 23 .7 8.7a2.4 2.4 0 0 0 4.1 1.6Z" fill="#ffffff" fill-opacity="0.9" transform="translate(-20 -8) scale(0.86)"/>
 </svg>

@@ -4,3 +4,6 @@
       config:
         apiBaseUrl: https://api.telegram.org
         timeoutMs: 20000
+        turnNotify: true
+        turnNotifyMinutes: 2
+        turnNotifyStepLimit: 200

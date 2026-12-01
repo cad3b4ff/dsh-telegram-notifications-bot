@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-telegram-notifications",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Telegram notifications: lets the agent post a message to a Telegram chat through the Bot API.",
   "type": "module",

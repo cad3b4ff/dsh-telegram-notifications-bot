@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Telegram notifications",
-    "description": "Lets the agent post a message to a Telegram chat with the send_telegram_message tool. The bot token and chat id come from the TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID environment variables and are never stored in the plugin. On a network that cannot reach api.telegram.org directly, set HTTPS_PROXY in the launch environment. Nothing is sent unless the agent calls the tool.",
+    "description": "Lets the agent post a message to a Telegram chat with the send_telegram_message tool, and reports every turn that ran longer than two minutes when it closes. The bot token and chat id come from the TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID environment variables and are never stored in the plugin. On a network that cannot reach api.telegram.org directly, set HTTPS_PROXY in the launch environment. Both the threshold and the automatic reports are row settings.",
     "detail": "docs/DETAIL.md"
   }
 }
