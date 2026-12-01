@@ -13,29 +13,31 @@ A Telegram integration plugin for **DeepSeek Harness Desktop** that allows AI ag
 
 ## Installation & Setup
 
+Open DeepSeek Harness Desktop.
+Navigate to Plugins / Plugin Manager.
+Select the option to install or import a local plugin.
+Choose the plugin bundle directory containing package.json and cordis.patch.yml.
+Install and enable Telegram Notifications.
+
 ### 1. Configure Telegram Bot
 
 Create a bot using [@BotFather](https://t.me/BotFather) and obtain its API token.
-
 Get your Telegram Chat ID by messaging your bot and retrieving the `chat.id` value from the Telegram Bot API.
 
 ### 2. Configure Environment Variables
 
 Create the following file:
-
 ```text
 %USERPROFILE%\.dsh\.env
 ```
 
 Add your credentials:
-
 ```dotenv
 TELEGRAM_BOT_TOKEN=your_bot_token
 TELEGRAM_CHAT_ID=your_chat_id
 ```
 
 If your network requires an HTTP proxy, configure it as well:
-
 ```dotenv
 HTTPS_PROXY=http://127.0.0.1:10809
 ```
